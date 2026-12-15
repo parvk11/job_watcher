@@ -89,12 +89,6 @@
     "title": "Research Internships",
     "url": "https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076"
   },
-  "ashby:pika:e135acb1-2a0b-47b4-81b2-3cb0f787657a": {
-    "company": "Pika",
-    "first_seen": "2026-09-11T04:49:43.391756+00:00",
-    "title": "Research Intern (BS/MS/PhD)",
-    "url": "https://jobs.ashbyhq.com/pika/e135acb1-2a0b-47b4-81b2-3cb0f787657a"
-  },
   "ashby:sierra:34b31b67-268c-4270-b48f-72e59064c96e": {
     "company": "Sierra",
     "first_seen": "2026-09-10T22:31:33.373038+00:00",
@@ -197,6 +191,12 @@
     "title": "Embedded Software Engineering Intern, Platform",
     "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006"
   },
+  "greenhouse:figureai:4736285006": {
+    "company": "Figure AI",
+    "first_seen": "2026-12-15T12:47:56.472179+00:00",
+    "title": "Systems Integration Engineer Intern [Winter 2027]",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
+  },
   "greenhouse:sambanovasystems:6270727004": {
     "company": "SambaNova",
     "first_seen": "2026-11-25T02:35:25.530947+00:00",
@@ -292,30 +292,6 @@
     "first_seen": "2026-12-02T21:42:49.809488+00:00",
     "title": "Research Internship \u2014 RL",
     "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004"
-  },
-  "greenhouse:togetherai:5238460007": {
-    "company": "Together AI",
-    "first_seen": "2026-12-07T15:42:12.875914+00:00",
-    "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007"
-  },
-  "greenhouse:togetherai:5238462007": {
-    "company": "Together AI",
-    "first_seen": "2026-12-07T15:42:12.875914+00:00",
-    "title": "Research Intern, Inference (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007"
-  },
-  "greenhouse:togetherai:5238466007": {
-    "company": "Together AI",
-    "first_seen": "2026-12-07T15:42:12.875914+00:00",
-    "title": "Research Intern, Model Shaping (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238466007"
-  },
-  "greenhouse:togetherai:5238468007": {
-    "company": "Together AI",
-    "first_seen": "2026-12-07T15:42:12.875914+00:00",
-    "title": "Research Intern, Frontier Agents (Summer 2027)",
-    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007"
   },
   "lever:waabi:0fd4e30b-9bd1-4b53-9043-6088457363cb": {
     "company": "Waabi",
