@@ -113,6 +113,12 @@
     "title": "Research Internships",
     "url": "https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076"
   },
+  "ashby:pika:07a2b29b-2b3e-49ab-8faf-83a63b796153": {
+    "company": "Pika",
+    "first_seen": "2026-12-18T01:32:41.524324+00:00",
+    "title": "Growth Analytics Intern, Applied AI",
+    "url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153"
+  },
   "ashby:sierra:34b31b67-268c-4270-b48f-72e59064c96e": {
     "company": "Sierra",
     "first_seen": "2026-09-10T22:31:33.373038+00:00",
@@ -256,12 +262,6 @@
     "first_seen": "2026-10-01T22:46:20.300583+00:00",
     "title": "Software Engineering Intern (Summer 2027) ",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
-  },
-  "greenhouse:scaleai:4730845005": {
-    "company": "Scale AI",
-    "first_seen": "2026-10-01T22:46:20.300583+00:00",
-    "title": "Software Engineering Intern (Summer 2027) ",
-    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
   },
   "greenhouse:scaleai:4735665005": {
     "company": "Scale AI",
